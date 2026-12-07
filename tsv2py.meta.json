@@ -1,0 +1,11 @@
+{
+ "dropped_for_unresolvable_path": [],
+ "words_after": 16,
+ "funcs": 16,
+ "consts": 0,
+ "import_modules": [
+  "tsv",
+  "tsv.cpu_features",
+  "tsv.helper"
+ ]
+}
