@@ -30,7 +30,7 @@ TSV2PY_FUNCS = {
 TSV2PY_CONSTS = {
 }
 
-IMPORT_MODULES = ['parser', 'tsv', 'tsv.cpu_features', 'tsv.helper']
+IMPORT_MODULES = ["tsv", "tsv.cpu_features", "tsv.helper"]
 IMPORT_CHECK = r"(?<![\w.])(?:tsv)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
