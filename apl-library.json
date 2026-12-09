@@ -1,20 +1,20 @@
 {
-  "name": "tsv2py",
-  "package": "tsv2py",
-  "version": "1.0.0",
-  "title": "مكتبة tsv2py — مكتبة tsv للغة APL للغة APL",
-  "description": "مكتبة tsv للغة APL. كلمات عربية للغة APL تلف حزمة tsv.",
-  "entry": "tsv2py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tsv2py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tsv2py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tsv2py"
+ "name": "tsv2py",
+ "package": "tsv2py",
+ "version": "1.0.0",
+ "title": "مكتبة tsv2py للغة APL",
+ "description": "مكتبة tsv للغة APL. كلمات عربية للغة APL تلف حزمة tsv.",
+ "entry": "tsv2py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tsv2py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tsv2py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tsv2py"
 }
